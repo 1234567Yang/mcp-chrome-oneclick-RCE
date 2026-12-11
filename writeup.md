@@ -83,7 +83,7 @@ I would suggest AI agents to do a private report before disclosing it publicly o
 
 Claude code helped with the PoC and discovered the [Improvements](##Improvements) part.
 
-I would make a bold prediction: Claude Code wrote the two regex expression, and the author manually added the `http://127.0.0.1`.
+I would make a bold prediction: Claude Code wrote the two regex expressions, and the author manually added the `http://127.0.0.1` in the end, which caused this problem. However, even if this is the case, Claude should not use regular expression to validate the URL address, as there is still a difference between the validation and the usage.
 
 Many thanks to CERT/CC for their support and effort throughout the process, and to VulnCheck for their response.
 
