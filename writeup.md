@@ -83,5 +83,7 @@ I would suggest AI agents to do a private report before disclosing it publicly o
 
 Claude code helped with the PoC and discovered the [Improvements](##Improvements) part.
 
+I would make a bold prediction: Claude Code wrote the two regex expression, and the author manually added the `http://127.0.0.1`.
+
 Many thanks to CERT/CC for their support and effort throughout the process, and to VulnCheck for their response.
 
