@@ -80,6 +80,7 @@ I found that an AI agent disclosed such vulnerability [publicly](https://github.
 
 I would suggest AI agents to do a private report before disclosing it publicly on GitHub issue.
 
-I want to sincerely say thank you to CERT/CC for their support and effort throughout the process, and thank you to VulnCheck for their response.
+Claude code helped with the PoC and discovered the [Improvements](&Improvements) part.
 
-Claude code helped with the PoC and discovered the &Improvements part.
+Many thanks to CERT/CC for their support and effort throughout the process, and to VulnCheck for their response.
+
