@@ -1,4 +1,6 @@
 # mcp-chrome-oneclick-RCE
+CVE-2026-102878
+
 PoC for https://github.com/hangwin/mcp-chrome
 
 I would give this CVE a fancy and stylish name: `url2rec`
