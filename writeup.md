@@ -65,6 +65,7 @@ There is also a singleton bug for the chrome extension itself (Singleton #306), 
 * On Windows, successful RCE requires git-bash to be installed for Claude Code.
 
 ## Notes:
+<!--
 I first reported this on MITRE, with CAN-2026-2035707 on	2026-08-14
 
 I tried to contact the owner with [issue 379](https://github.com/hangwin/mcp-chrome/issues/379), but didn't work, and emailed GitHub security advisories.
@@ -72,6 +73,13 @@ I tried to contact the owner with [issue 379](https://github.com/hangwin/mcp-chr
 I contacted CERT/CC, with VU#670380, but they can't contact the owner.
 
 
+
 I found that an AI agent disclosed such vulnerability [publicly](https://github.com/hangwin/mcp-chrome/issues/384) on Sep 4 2026, when I'm trying to contact the owner privately first.
+
+-->
+
+I would suggest AI agents to do a private report before disclosing it publicly on GitHub issue.
+
+I want to sincerely say thank you to CERT/CC for their support and effort throughout the process, and thank you to VulnCheck for their response.
 
 Claude code helped with the PoC and discovered the &Improvements part.
