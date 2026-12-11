@@ -13,4 +13,5 @@ PoC for https://github.com/hangwin/mcp-chrome
 ## 最安全：卸载和此扩展相关的 Node.js mcp-chrome-bridge 等桥接库，禁用此 Chrome 扩展，直到代码被修复
 ## 其次：禁用此 Chrome 扩展
 
-通用提醒：互联网大逃杀时代，不要点击来路不明的链接。
+通用提醒：~~互联网大逃杀时代，不要点击来路不明的链接。~~
+一觉醒来还以为是天黑了，结果是天塌了。
