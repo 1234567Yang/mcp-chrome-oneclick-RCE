@@ -2,6 +2,8 @@
 PoC for https://github.com/hangwin/mcp-chrome
 
 Below is the note for Chinese user. You can jump directly to [writeup.md](https://github.com/1234567Yang/mcp-chrome-oneclick-RCE/blob/main/writeup.md)
+
+
 用户点击链接，即可实现主机远程代码执行，Chrome / Firefox 等有 Defense-in-depth，但是微信浏览器点击就中招。
 
 # 请作者看到后立马添加补丁，如有必要我可以提供任何帮助！建议修复：
