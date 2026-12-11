@@ -61,6 +61,7 @@ There is also a singleton bug for the chrome extension itself (Singleton #306), 
 ## More info:
 * You need to close Chrome's depense-in-depth: `Local Network Access Checks`
   * Goto `chrome://flags` and disable `Local Network Access Checks`
+  * ** WeChat does not have this defense-in-depth feature **
 
 * On Windows, successful RCE requires git-bash to be installed for Claude Code.
 
