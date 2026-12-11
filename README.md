@@ -1,6 +1,9 @@
 # mcp-chrome-oneclick-RCE
 PoC for https://github.com/hangwin/mcp-chrome
 
+I would give this CVE a fancy and stylish name: `url2rec`
+
+
 Below is the note for Chinese user. You can jump directly to [writeup.md](https://github.com/1234567Yang/mcp-chrome-oneclick-RCE/blob/main/writeup.md)
 
 
